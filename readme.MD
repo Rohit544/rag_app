@@ -374,4 +374,4 @@ Project Link: [https://github.com/YOUR_USERNAME/rag-chat-app](https://github.com
 
 ---
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by Rohit Ojha
